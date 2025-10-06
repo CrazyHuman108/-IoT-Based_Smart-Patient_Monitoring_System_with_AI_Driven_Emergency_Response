@@ -1,0 +1,2 @@
+message_id,user_id,user_name,user_role,message,timestamp,is_read
+6fb390ef-de0f-4d91-91bb-2c165fb87a32,doctor_001,Dr. Smith,doctor,hii,2025-09-02T09:43:37.524648,False
